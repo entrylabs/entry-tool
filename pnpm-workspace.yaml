@@ -15,7 +15,6 @@ overrides:
   'brace-expansion@^1': '^1.1.18'
   'cipher-base@^1': '^1.0.5'
   'cross-spawn@^7': '^7.0.5'
-  'dompurify@^2': '^2.5.9'
   'elliptic@^6': '^6.6.1'
   'express@^4': '^4.20.0'
   'flatted@^3': '^3.4.2'

@@ -18,7 +18,6 @@ import ContextMenu from '../components/widget/contextMenu';
 import { withKnobs, text, select } from '@storybook/addon-knobs';
 import { action } from '@storybook/addon-actions';
 import httpService from '../config/axios';
-import 'tui-grid/dist/tui-grid.css';
 import {
     PROJECTS_SAMPLE,
     SPRITE_SAMPLE,
@@ -33,7 +32,6 @@ import {
 
 import configureStore from '../store';
 import Chart, { ScatterGrid } from '../components/widget/Chart/index';
-import Table from '../components/widget/Table';
 import ModalChart from '../components/widget/modalChart';
 import BillBoard from '../components/widget/BillBoard';
 import Tree from '../components/widget/Tree';
@@ -653,9 +651,6 @@ storiesOf('AiLayout', module)
             }}
             title={'binary tree'}
         />
-    ))
-    .add('테이블', () => (
-        <Table table={[TABLE_SAMPLE3.fields, ...TABLE_SAMPLE3.origin]} editor={'text'} />
     ))
     .add('DataAnalytics', () => (
         <DataAnalytics
