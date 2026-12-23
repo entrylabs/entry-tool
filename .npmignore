@@ -54,7 +54,6 @@ bower_components
 /public
 /src
 /config
-.storybook
 .vscode
 .config
 .idea
