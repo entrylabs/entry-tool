@@ -18,12 +18,9 @@ yarn add entry-tool
 git clone https://github.com/entrylabs/entry-tool
 ```
 
-entry-tool 실행
+entry-tool 빌드(변경 감시)
 
 ```bash
-yarn
-yarn start
-#or
-npm install
-npm run start
+corepack pnpm install
+corepack pnpm dev
 ```
