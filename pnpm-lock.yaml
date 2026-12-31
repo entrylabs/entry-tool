@@ -6114,8 +6114,9 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
-  ua-parser-js@0.7.38:
-    resolution: {integrity: sha512-fYmIy7fKTSFAhG3fuPlubeGaMoAd6r0rSnfEsO5nEY55i26KSLt9EH7PLQiiqPUhNqYIJvSkTy1oArIcXAbPbA==}
+  ua-parser-js@0.7.42:
+    resolution: {integrity: sha512-ul+kFKZWeI3tW5+h4OQdzAOtNh8U8da1AHgoh4BC7u0vPm8dA5RRm1+Wk6Rz0jLXme7E5xgYkJNtOQWj5+szrg==}
+    hasBin: true
 
   uglify-js@3.17.4:
     resolution: {integrity: sha512-T9q82TJI9e/C1TAxYvfb16xO120tMVFZrGA3f9/P4424DNu6ypK103y0GPFVa17yotwSyZW5iYXgjYHkGrJW/g==}
@@ -10288,7 +10289,7 @@ snapshots:
       object-assign: 4.1.1
       promise: 7.3.1
       setimmediate: 1.0.5
-      ua-parser-js: 0.7.38
+      ua-parser-js: 0.7.42
     transitivePeerDependencies:
       - encoding
 
@@ -12520,7 +12521,7 @@ snapshots:
     dependencies:
       react: 17.0.2
       react-dom: 17.0.2(react@17.0.2)
-      ua-parser-js: 0.7.38
+      ua-parser-js: 0.7.42
 
   react-dom@17.0.2(react@17.0.2):
     dependencies:
@@ -13579,7 +13580,7 @@ snapshots:
 
   typescript@5.4.5: {}
 
-  ua-parser-js@0.7.38: {}
+  ua-parser-js@0.7.42: {}
 
   uglify-js@3.17.4: {}
 
